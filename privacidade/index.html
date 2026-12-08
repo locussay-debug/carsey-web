@@ -276,7 +276,7 @@
         </nav>
 
         <p class="meta">
-          Versão 2.1 · Vigente desde 23 de novembro de 2026 · Última atualização: 23 de novembro de 2026
+          Versão 2.2 · Vigente desde 23 de novembro de 2026 · Última atualização: 8 de dezembro de 2026
         </p>
 
         <section class="resumo">
@@ -509,13 +509,36 @@
           </li>
         </ul>
 
+        <h3>Notificações no celular (Android e iPhone)</h3>
+        <ul>
+          <li>
+            <b>Identificador de notificações do aparelho</b>: se você permitir notificações no
+            Android ou no iPhone, guardamos um código do seu aparelho (o <i>push token</i>, gerado
+            pelo serviço de notificações do Expo). Também guardamos se as notificações estão
+            permitidas ou não no aparelho. Esses dados ficam ligados à sua conta. Na versão web,
+            esse código não é gerado.
+          </li>
+          <li>
+            Usamos esse identificador só para enviar avisos do Carsey, como quando um carro que você
+            cadastrou entra no catálogo. Para entregar o aviso, enviamos ao Expo esse código e o
+            texto do aviso (que pode citar o modelo e o ano do seu carro), e o Expo o repassa ao
+            serviço de notificações da Apple (iPhone) ou do Google (Android).
+          </li>
+          <li>
+            Quando você sai da conta, o app pede para apagar o código deste aparelho. Se não houver
+            internet nesse momento, ele pode continuar guardado até outra conta entrar neste
+            aparelho ou até o serviço de envio informar que o aparelho não recebe mais avisos. Ao
+            excluir a conta, o código é apagado junto com os dados dela. Os lembretes de manutenção
+            continuam sendo agendados no próprio aparelho.
+          </li>
+        </ul>
+
         <h3>Dados guardados só no seu aparelho</h3>
         <ul>
           <li>
             Sua sessão de login (no Android, no armazenamento seguro do sistema; na web, no
             armazenamento do navegador), qual veículo está selecionado e os lembretes agendados como
-            notificações locais. As notificações são criadas no próprio aparelho; não usamos serviço
-            de notificações remotas.
+            notificações locais, que são criadas no próprio aparelho.
           </li>
           <li>
             Se você anexar um comprovante ou boleto de licenciamento ou IPVA, ou a foto do carro,
@@ -715,8 +738,14 @@
               </tr>
               <tr>
                 <td><b>Expo (EAS)</b></td>
-                <td>Ferramenta usada para gerar o aplicativo.</td>
-                <td>Nenhum dado seu de uso do app</td>
+                <td>
+                  Ferramenta usada para gerar o aplicativo e serviço de envio das notificações no
+                  celular (Android e iPhone).
+                </td>
+                <td>
+                  Identificador de notificações do aparelho e o texto do aviso enviado (que pode
+                  citar o modelo e o ano do seu carro)
+                </td>
               </tr>
             </tbody>
           </table>
@@ -732,7 +761,8 @@
           fornecedores podem processar dados em servidores fora do Brasil, especialmente nos Estados
           Unidos: o Google (login com o Google, “Ler nota” / API Gemini e Google Play), a Apple
           (login com a Apple no iPhone), o Resend
-          (e-mails da conta) e o GitHub (versão web). Nesses casos, a transferência acontece para
+          (e-mails da conta), o Expo (envio das notificações no celular) e o GitHub (versão
+          web). Nesses casos, a transferência acontece para
           executar o serviço que você pediu ou o contrato de assinatura, e com fornecedores que
           adotam cláusulas contratuais e medidas de segurança compatíveis com a LGPD (art. 33).
         </p>
