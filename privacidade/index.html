@@ -276,7 +276,8 @@
         </nav>
 
         <p class="meta">
-          Versão 2.2 · Vigente desde 23 de novembro de 2026 · Última atualização: 8 de dezembro de 2026
+          Versão 2.3 · Vigente desde 23 de novembro de 2026 · Última atualização: 30 de dezembro de
+          2026
         </p>
 
         <section class="resumo">
@@ -288,8 +289,10 @@
               você da próxima manutenção.
             </li>
             <li>
-              Não vendemos seus dados, não mostramos anúncios e não usamos ferramentas de
-              rastreamento ou publicidade.
+              Não vendemos seus dados e não mostramos anúncios dentro do app. No Android (e no site
+              de divulgação carsey.com.br), usamos medição básica de campanhas (Google Analytics
+              para Firebase e Google Ads) apenas para saber quais anúncios trazem instalações e
+              cadastros de veículo, sem enviar nome, e-mail, placa nem dados do seu carro.
             </li>
             <li>Não coletamos sua localização nem seus contatos.</li>
             <li>
@@ -560,11 +563,29 @@
           <li>Notificações: para os lembretes de manutenção. Você pode desligar quando quiser.</li>
         </ul>
 
+        <h3>Medição de campanhas (somente Android)</h3>
+        <ul>
+          <li>
+            No <b>Android</b>, o Carsey usa o <b>Google Analytics para Firebase</b>, vinculado ao
+            Google Ads, apenas para medir abertura/instalação e o evento de confirmação de cadastro
+            de veículo (<code>veiculo_cadastrado</code>). Não enviamos nome, e-mail, placa, fotos,
+            gastos, oficina nem modelo do carro para essa ferramenta.
+          </li>
+          <li>
+            No <b>iPhone</b> e na <b>versão web do app</b> (<code>app.carsey.com.br</code>), esse
+            SDK não é carregado. No site de divulgação (<code>carsey.com.br</code>), usamos a tag
+            básica do Google Ads apenas para contar cliques nos botões das lojas.
+          </li>
+        </ul>
+
         <h3>O que não coletamos</h3>
         <p>
-          Não coletamos localização, contatos, identificador de publicidade, histórico de navegação
-          nem dados de outros apps. Não usamos ferramentas de análise de comportamento ou de
-          publicidade.
+          Não coletamos localização, contatos, histórico de navegação nem dados de outros apps, e
+          não exibimos anúncios no Carsey. No iPhone e na versão web do app, não usamos SDK de
+          análise de campanhas. No Android, o Firebase Analytics pode usar identificadores técnicos
+          do aparelho gerenciados pelo Android/Google (conforme as configurações de privacidade do
+          seu aparelho) exclusivamente para atribuir instalações e cadastros de veículo vindos de
+          campanhas do Google Ads.
         </p>
 
         <h2>3. Para que usamos e com qual base legal</h2>
@@ -616,6 +637,15 @@
               </tr>
               <tr>
                 <td>
+                  Medir o desempenho de campanhas de divulgação do app no Android (instalações e
+                  cadastros de veículo via Firebase Analytics e Google Ads)
+                </td>
+                <td>
+                  Legítimo interesse, com o mínimo de dados e sem exibir anúncios no app (inciso IX)
+                </td>
+              </tr>
+              <tr>
+                <td>
                   Responder a pedidos seus e cumprir obrigações legais ou ordens de autoridades
                 </td>
                 <td>
@@ -626,8 +656,8 @@
           </table>
         </div>
         <p>
-          Não usamos seus dados para publicidade, não traçamos perfis de comportamento e não tomamos
-          decisões automatizadas que afetem seus direitos.
+          Não exibimos anúncios no Carsey, não vendemos seus dados e não traçamos perfis de
+          comportamento nem tomamos decisões automatizadas que afetem seus direitos.
         </p>
 
         <h2>4. Com quem compartilhamos</h2>
@@ -682,6 +712,19 @@
                 <td><b>Google (API Gemini)</b></td>
                 <td>Leitura automática de notas, só quando você usa o “Ler nota”.</td>
                 <td>A imagem ou PDF enviado para leitura</td>
+              </tr>
+              <tr>
+                <td><b>Google (Firebase Analytics e Google Ads)</b></td>
+                <td>
+                  Medição de campanhas de divulgação do app <b>somente no Android</b> (e cliques nos
+                  botões das lojas em carsey.com.br), sem exibir anúncios no Carsey.
+                </td>
+                <td>
+                  Evento técnico de abertura/instalação e confirmação de cadastro de veículo
+                  (<code>veiculo_cadastrado</code>), além de identificadores técnicos do aparelho
+                  gerenciados pelo Android/Google. Não enviamos nome, e-mail, placa nem dados do
+                  carro
+                </td>
               </tr>
               <tr>
                 <td><b>Google Play (Google)</b></td>
@@ -759,7 +802,8 @@
         <p>
           Os dados do app ficam em servidores no Brasil (Supabase, região de São Paulo). Alguns
           fornecedores podem processar dados em servidores fora do Brasil, especialmente nos Estados
-          Unidos: o Google (login com o Google, “Ler nota” / API Gemini e Google Play), a Apple
+          Unidos: o Google (login com o Google, “Ler nota” / API Gemini, Google Play e Firebase
+          Analytics / Google Ads no Android), a Apple
           (login com a Apple no iPhone), o Resend
           (e-mails da conta), o Expo (envio das notificações no celular) e o GitHub (versão
           web). Nesses casos, a transferência acontece para
